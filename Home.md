@@ -1,5 +1,5 @@
 todo (優先順位順)
-- issue に tag つける
+[x] issue に tag つける
 - シーケンス図書いて設計考える
 - App class つくる
 - App class つくったらそれに合わせてファイル構造も変更
